@@ -63,7 +63,7 @@ I'm looking for a junior developer role, ideally in C#, .NET and Azure.
 
 Blacklight Software is a Microsoft-focused consultancy whose clients include housing associations and pharmaceutical companies. In my role I built Blazor applications on .NET, C# plugins for Dataverse and Power Automate flows, and released changes through Git and Azure DevOps across development, UAT and production.
 
-I also worked on the help desk, where I resolved 171 support cases for Dynamics 365 clients. This involved identifying the root cause and explaining the fix clearly to non-technical users. I worked with business analysts on requirements and with project managers on scope and timelines, as part of a Scrum team that met twice a week. During the apprenticeship I earned the Microsoft PL-200 (Power Platform Functional Consultant) certification.
+I also worked on the help desk, where I resolved 176 support cases for Dynamics 365 clients. This involved identifying the root cause and explaining the fix clearly to non-technical users. I worked with business analysts on requirements and with project managers on scope and timelines, as part of a Scrum team that met twice a week. During the apprenticeship I earned the Microsoft PL-200 (Power Platform Functional Consultant) certification.
 
 ## Connect
 
