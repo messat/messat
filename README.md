@@ -2,6 +2,8 @@
 
 ## Software Developer | C# | .NET | Azure
 
+My portfolio has screenshots and demo videos of my projects: [messat.github.io](https://messat.github.io)
+
 I'm a **software developer** with a background in **pharmacy**. I spent 18 months at Blacklight Software as a Level 4 apprentice, building and supporting client apps on the Microsoft stack, and finished with a Merit overall and a Distinction for my end-point assessment project.
 
 I'm looking for a junior developer role, ideally in C#, .NET and Azure.
